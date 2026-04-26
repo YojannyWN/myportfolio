@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/YojannyWN/myportfolio.git/static/css/main.07d87245.css",
-    "main.js": "/YojannyWN/myportfolio.git/static/js/main.739a17c9.js",
-    "index.html": "/YojannyWN/myportfolio.git/index.html",
-    "main.07d87245.css.map": "/YojannyWN/myportfolio.git/static/css/main.07d87245.css.map",
-    "main.739a17c9.js.map": "/YojannyWN/myportfolio.git/static/js/main.739a17c9.js.map"
+    "main.css": "/myportfolio/static/css/main.07d87245.css",
+    "main.js": "/myportfolio/static/js/main.739a17c9.js",
+    "index.html": "/myportfolio/index.html",
+    "main.07d87245.css.map": "/myportfolio/static/css/main.07d87245.css.map",
+    "main.739a17c9.js.map": "/myportfolio/static/js/main.739a17c9.js.map"
   },
   "entrypoints": [
     "static/css/main.07d87245.css",
